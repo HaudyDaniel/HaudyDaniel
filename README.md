@@ -76,7 +76,7 @@ Identificar, documentar y escalar problemas de calidad de datos, desempeño de m
 ### Oficial de Datos  
 **Acción contra el Hambre**  
 Bogotá, D. C.  
-Julio/2025 - Actualmente
+Julio/2025 - Julio/2026
 
 </td>
 <td width="65%">
