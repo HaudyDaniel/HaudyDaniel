@@ -49,6 +49,30 @@ Profesional con sólidas habilidades comunicativas y formación orientada a la e
 <tr>
 <td width="35%">
 
+### Model Monitoring & Validation Support Specialist
+**ScotiaGBS Colombia | Scotiabank Group**  
+Bogotá, D. C.  
+Julio/2026 – Actualmente
+
+</td>
+<td width="65%">
+
+Ejecutar procesos de monitoreo mensual de modelos y reglas de prevención de fraude, evaluando la consistencia, trazabilidad, desempeño y calidad de los resultados analíticos en producción.
+
+Preparar documentación técnica y materiales analíticos para la validación de modelos y reglas de fraude, apoyando procesos de auditoría, revisiones regulatorias y gestión de riesgo de modelos de Machine Learning (ML).
+
+Desarrollar reportes estandarizados y análisis utilizando Python, Power BI y plataformas de datos en la nube, fortaleciendo la automatización, visualización y seguimiento de indicadores de desempeño.
+
+Identificar, documentar y escalar problemas de calidad de datos, desempeño de modelos y controles analíticos, aportando evidencia técnica para la toma de decisiones y el cumplimiento de estándares internos y regulatorios internacionales.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="35%">
+
 ### Oficial de Datos  
 **Acción contra el Hambre**  
 Bogotá, D. C.  
